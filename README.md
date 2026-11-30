@@ -1,5 +1,6 @@
 # data-cleaning-IMDB100-python
 Proyecto de limpieza de datos usando python pandas. Se trabaja una base con problemas de la página oficial de Kaggle de las mejores 100 películas de la historia.
+'https://www.kaggle.com/datasets/davidfuenteherraiz/messy-imdb-dataset'
 # Limpieza de Datos de Películas (IMDb Dataset) con Python y Pandas
 
 Proyecto de limpieza y estandarización de datos desarrollado en **Google Colab** con **Python** y **pandas** a partir de un dataset público de Kaggle (`messy_IMDB_dataset.csv`). El objetivo fue diagnosticar errores de calidad de datos, corregir inconsistencias de formato y dejar una tabla confiable para análisis o modelado.
