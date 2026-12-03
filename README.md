@@ -15,6 +15,15 @@ El archivo original contiene **101 registros y 12 columnas** (delimitado por `;`
 * **Clasificación por edad (`Content Rating`):** Imputación de los **24 valores nulos** con la etiqueta `"sin calificación"` para evitar pérdidas de filas y mantener trazabilidad de los registros sin clasificación asignada.
 * **Puntuación (`Score`):** Mitigación y depuración de caracteres no numéricos, símbolos y separadores anómalos para convertir la columna a un tipo numérico válido.
 * **Duración (`Duration`), país (`Country`) y recaudación (`Income`):** Estandarización de unidades, corrección de variantes o errores tipográficos y conversión a formatos consistentes.
+* Se aplicó un ajuste complementario sobre el dataset limpio para dejar los datos consistentes para análisis:
+
+*Escala de Score: se dividieron sucesivamente entre 10 los valores mayores a 10 y se redondearon a un decimal, dejando el rango en 7.4–9.3 (media 8.24).
+
+*Normalización de Country: se unificaron variantes y errores tipográficos (US y US. → USA; Italy1 → Italy; New Zesland y New Zeland → New Zealand).
+
+*Consolidación de Content_rating: se agruparon sin calificacion y Not Rated bajo la etiqueta Unrated.
+
+*Corrección de texto en Original_title: se corrigió el residuo "La vita B9 bella" por "La vita è bella".
 
 ## Stack tecnológico
 * **Google Colab**
